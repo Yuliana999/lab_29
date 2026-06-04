@@ -1,0 +1,47 @@
+.blog-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 480px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.blog-card h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.blog-card p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.blog-img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+.tags {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 14px;
+  color: #222;
+  font-size: 15px;
+}
+
+.tags li {
+  margin-bottom: 4px;
+}
+
+.blog-card a {
+  color: #1a73e8;
+  text-decoration: underline;
+  font-size: 15px;
+}
